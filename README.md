@@ -1,2 +1,3 @@
-# top-trader
+# Top trader
+
 A stock trading app
